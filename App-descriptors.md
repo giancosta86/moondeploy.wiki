@@ -70,7 +70,7 @@ The fields can be in any order (as it is a JSON file), and can be briefly descri
 
 * **BaseURL**: the URL (*HTTP or HTTPS*) from which the packages will be downloaded. It generally refers to the URL where the descriptor itself will reside. Furthermore, it should be HTTPS, for enhanced security. *Mandatory*
 
-	**NOTE**: if BaseURL has the following format: **https://github.com/USER_NAME/REPO_NAME/releases/latest**, then MoonDeploy will automatically call [GitHub's API](https://developer.github.com/v3/) to resolve the actual URL of the latest descriptor for the given repository.
+	**NOTE**: if BaseURL has the following format: **https://github.com/USER_NAME/REPO_NAME/releases/latest**, then MoonDeploy will automatically call [GitHub's API](https://developer.github.com/) to resolve the actual URL of the latest descriptor for the given repository.
 
 * **Publisher**: the publisher will be shown at the application's first run. *Mandatory*
 
