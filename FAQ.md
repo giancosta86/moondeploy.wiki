@@ -32,7 +32,7 @@ You should see *a lot* of logging, telling you what was wrong.
 
 ## How do I uninstall an application?
 
-Just open the app gallery (located under **MoonDeploy_Dir/app** - on Windows, the default is **C:\MoonDeploy\apps**), find the application's directory and delete it! ^\_\_^
+Just open the app gallery (located under **MoonDeploy_Dir/app** - on Windows, the default is **C:\MoonDeploy\apps**), find the application's directory and delete it! ^\_\_^ Additionally, you should also delete its desktop shortcut, if you opted for creating it.
 
 ## Why is the loader screen so aesthetically plain?
 
