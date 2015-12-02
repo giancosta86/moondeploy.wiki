@@ -23,7 +23,7 @@ The structure is fairly simple - let's see and comment an example where *all* th
 		"*": "mainIcon.png"
 	},
 
-	"BaseURL": "https://github.com/giancosta86/test",
+	"BaseURL": "https://github.com/giancosta86/test/releases/latest",
 	"Publisher": "Gianluca Costa",
 
 	"PackageVersions": {
