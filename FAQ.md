@@ -1,6 +1,6 @@
 ## Why MoonDeploy crashes when I try to start an app from Firefox / Chrome?
 
-MoonDeploy requires a 64-bit system, and it is recommended that you employ the 64-bit version of your browser as well - crashes might occur when you use an old 32-bit browser.
+MoonDeploy requires a 64-bit system, and it is recommended that you employ the 64-bit version of your browser as well - crashes might occur when you use an old 32-bit browser version.
 
 
 ## Is MoonDeploy designed to replace Java Web Start (or Getdown, or Zero Install, or ...)?
