@@ -22,7 +22,7 @@ Considering the portable nature of the Go programming language, the required ste
 0. Install a suitable C compiler, as well as library support for GTK 3. It is definitely an OS-dependent process, which might require you to consult the documentation of your operating system, compiler and libraries
 
 
-## User-interface customization step (for Mac OS users)
+## GUI customization step (for Mac OS users)
 
 On Mac OS, you can replace the Bash user interface with the GTK+ user interface, but you'll need to slightly change a pair of source files:
 
