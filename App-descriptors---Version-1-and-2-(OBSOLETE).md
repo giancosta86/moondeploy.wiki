@@ -1,3 +1,5 @@
+## WARNING: this page refers to an obsolete descriptor format - which is still opened but MoonDeploy, but now deprecated
+
 ## Introduction
 
 An app descriptor declares that a version of the application is available at a given *base URL*, from which its *packages* (that is, one or more *zip archives* containing the application files) will be downloaded.
