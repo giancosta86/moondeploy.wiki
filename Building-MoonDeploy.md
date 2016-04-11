@@ -32,7 +32,10 @@ Considering the portable nature of the Go programming language, the required ste
 
 0. Open a terminal within the **moondeploy** directory 
 
-0. Run: **git clone "https://github.com/giancosta86/moondeploy.git"**
+0. Run: 
+ ```bash
+ git clone "https://github.com/giancosta86/moondeploy.git"
+ ```
 
 
 
@@ -44,32 +47,37 @@ On Mac OS, you can replace the Bash user interface with the GTK+ user interface:
 
 0. Replace
 
-```go
-"github.com/giancosta86/moondeploy/moonclient/gui/bash"
-```
+ ```go
+ "github.com/giancosta86/moondeploy/moonclient/gui/bash"
+ ```
 
-with 
+ with 
 
-```go
-"github.com/giancosta86/moondeploy/moonclient/gui/gtk"
-```
+ ```go
+ "github.com/giancosta86/moondeploy/moonclient/gui/gtk"
+ ```
 
 0. Replace
 
-```go
-return bash.StartGUI(launcher, bootDescriptorPath)
-```
+ ```go
+ return bash.StartGUI(launcher, bootDescriptorPath)
+ ```
 
-with
+ with
 
-```go
-return gtk.StartGUI(launcher, bootDescriptorPath)
-```
+ ```go
+ return gtk.StartGUI(launcher, bootDescriptorPath)
+ ```
 
 
 ## Build steps
 
-0. Run **gradle build**. The most critical part will be to build the C libraries - please check the error messages and consult the documentation of your compiler suite
+0. Run: 
+
+ ```bash
+ gradle build
+ ```
+ The most critical part will be to build the C libraries - please check the error messages and consult the documentation of your compiler suite
 
 0. If the process completes successfully, you will find a **zip** file within the **build** subdirectory: it is the archive containing the binary files for your operating system!
 
@@ -77,5 +85,6 @@ return gtk.StartGUI(launcher, bootDescriptorPath)
 
 
 Now, to run an application packaged with MoonDeploy you should just run:
-  
-  **moondeploy "any .moondeploy descriptor"**
+ ```bash
+ moondeploy "any .moondeploy descriptor"
+ ```
