@@ -1,4 +1,4 @@
-This short tutorial is mainly dedicated to Mac OS users, - unfortunately, MoonDeploy binary packages are currently not available for Mac OS only, whereas they are ready for Linux and Windows.
+This short tutorial is mainly dedicated to Mac OS users - especially if they wish to customize MoonDeploy making it employ the GTK+ user interface (available out-of-the-box for Windows and Linux) in lieu of the terminal interface.
 
 Considering the portable nature of the Go programming language, the required steps are the same for every OS.
 
@@ -20,6 +20,37 @@ Considering the portable nature of the Go programming language, the required ste
   * add its **bin** subdirectory to the **PATH** environment variable
 
 0. Install a suitable C compiler, as well as library support for GTK 3. It is definitely an OS-dependent process, which might require you to consult the documentation of your operating system, compiler and libraries
+
+
+## User-interface customization step (for Mac OS users)
+
+On Mac OS, you can replace the Bash user interface with the GTK+ user interface, but you'll need to slightly change a pair of source files:
+
+0. In the project directory, open the file named **moonclient/verbs/startGUI_darwin.go** 
+
+0. Replace
+
+```go
+"github.com/giancosta86/moondeploy/moonclient/gui/bash"
+```
+
+with 
+
+```go
+"github.com/giancosta86/moondeploy/moonclient/gui/gtk"
+```
+
+0. Replace
+
+```go
+return bash.StartGUI(launcher, bootDescriptorPath)
+```
+
+with
+
+```go
+return gtk.StartGUI(launcher, bootDescriptorPath)
+```
 
 
 ## Build steps
