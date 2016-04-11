@@ -24,7 +24,7 @@ Considering the portable nature of the Go programming language, the required ste
 
 ## GUI customization step (for Mac OS users)
 
-On Mac OS, you can replace the Bash user interface with the GTK+ user interface, but you'll need to slightly change a pair of source files:
+On Mac OS, you can replace the Bash user interface with the GTK+ user interface, but you'll need to slightly change a few source files:
 
 0. In the project directory, open the file named **moonclient/verbs/startGUI_darwin.go** 
 
