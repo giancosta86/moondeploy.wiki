@@ -24,6 +24,6 @@ The other parameters should only be changed in particular situations:
 
 * **LocalDirectory**: overrides the default local directory - which contains the **apps** and **logs** subdirectories. Defaults to **USER_DIRECTORY/MoonDeploy**.
 
-* **BufferSize**: is the size in bytes of the buffer employed while performing I/O and network operations - the default is 524288 - that is, 512 KB.
+* **BufferSize**: is the size in bytes of the buffer employed while performing I/O and network operations - the default is 1048576 - that is, 1 MB.
 
 * **LoggingLevel**: can be used to filter the log output. It can be **debug**, **info**, **notice**, **warning**, **error** or **critical** (case-insensitive); declaring a logging level will make MoonDeploy only print out messages having equal or more severe level.
