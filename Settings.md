@@ -6,7 +6,7 @@ It should follow the standard JSON format, having this structure:
 
 ```json
 {
-	"GalleryDir":    "Path to the gallery dir",
+	"LocalDirectory":    "Path to the local dir",
 	"BufferSize":    1048576,
 	"LoggingLevel":  "INFO",
 	"SkipAppOutput": false
@@ -22,7 +22,7 @@ Generally speaking, you should only consider:
 
 The other parameters should only be changed in particular situations:
 
-* **GalleryDir**: overrides the default gallery dir - which is the **apps** subdirectory of MoonDeploy's directory
+* **LocalDirectory**: overrides the default local directory - which contains the **apps** and **logs** subdirectories. Defaults to **USER_DIRECTORY/MoonDeploy**.
 
 * **BufferSize**: is the size in bytes of the buffer employed while performing I/O and network operations - the default is 524288 - that is, 512 KB.
 
