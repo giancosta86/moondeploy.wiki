@@ -1,4 +1,4 @@
-## WARNING: this page refers to an obsolete descriptor format - which is still opened but MoonDeploy, but now deprecated
+## WARNING: this page refers to an obsolete descriptor format - which is still opened but MoonDeploy, but now deprecated. Please consult [the modern documentation](https://github.com/giancosta86/moondeploy/wiki/App-descriptor:-Version-3)
 
 ## Introduction
 
