@@ -21,6 +21,8 @@ Considering the portable nature of the Go programming language, the required ste
 
 0. Install a suitable C compiler, as well as library support for GTK 3. It is definitely an OS-dependent process, which might require you to consult the documentation of your operating system, compiler and libraries
 
+0. Install the GTK runtime libraries - which, for example, might be provided by [GIMP](https://www.gimp.org/).
+
 
 ## Project setup
 
