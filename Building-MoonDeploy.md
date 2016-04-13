@@ -85,6 +85,8 @@ On Mac OS, you can replace the Bash user interface with the GTK+ user interface:
 
 0. Extract the zip file to a directory of your choice, which you should add to the **PATH** environment variable
 
+0. Be sure to add the resource files (in particular, **.png** images) from the **PROJECT_DIR/moonclient/resources/** directory
+
 
 Now, to run an application packaged with MoonDeploy you should just run:
  ```bash
