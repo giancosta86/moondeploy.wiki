@@ -1,4 +1,5 @@
 Welcome to the MoonDeploy's wiki!
 
-Please, click on a page title in the sidebar to navigate to the related page.
+* If you are a user and wish to know more about employing MoonDeploy, please refer to [MoonDeploy for users]().
 
+* If you are a developer and would like to discover more details on MoonDeploy and its engine, please consult [MoonDeploy for Developers]()
