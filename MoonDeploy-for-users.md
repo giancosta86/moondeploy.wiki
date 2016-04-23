@@ -3,7 +3,7 @@
 ![Downloading](https://github.com/giancosta86/moondeploy/blob/master/screenshots/downloading.png)
 
 
-MoonDeploy is a simple and open source tool, written in Go, that:
+MoonDeploy is a *simple* and *open source* tool, written in Go, that:
 
 * Starts any application having an associated **.moondeploy** file (called **app descriptor**)
 
