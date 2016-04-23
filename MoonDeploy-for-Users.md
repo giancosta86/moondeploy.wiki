@@ -1,17 +1,17 @@
-![Downloading](screenshots/downloading.png)
-
-
 ## Introduction
+
+![Downloading](https://github.com/giancosta86/moondeploy/blob/master/screenshots/downloading.png)
+
 
 MoonDeploy is a simple and open source tool, written in Go, that:
 
-1. Starts any application having an associated **.moondeploy** descriptor
+* Starts any application having an associated **.moondeploy** descriptor
 
-2. Transparently and consistently organizes (by website) such applications in a centralized, per-user directory - called *app gallery*: by default, such directory is **USER_DIRECTORY/MoonDeploy/apps**
+* Transparently and consistently organizes (by website) such applications in a centralized, per-user directory - called *app gallery*: by default, such directory is **USER_DIRECTORY/MoonDeploy/apps**
 
-3. Automatically checks for updates and installs them
+* Automatically checks for updates and installs them
 
-4. Is especially suitable for open source applications hosted on [GitHub](https://github.com/)
+* Is especially suitable for open source applications hosted on [GitHub](https://github.com/)
 
 There are already similar solutions (for example Java Web Start, Getdown or Zero Install), but MoonDeploy is designed to make both deployment and installation definitely minimalist and simple, as well as GitHub-aware.
 
@@ -34,7 +34,11 @@ MoonDeploy can be easily installed:
 * **Mac OS X** - it is now supported, but the GUI is command-line only: you should download MoonDeploy's zip file from the [download area](https://github.com/giancosta86/moondeploy/releases/latest), extract it and manually associate MoonDeploy with *.moondeploy* files in your file manager.
 If you are an experienced user, you might want to add the GTK+ user interface to your Mac OS version, too: please, consult [the build wiki page](https://github.com/giancosta86/moondeploy/wiki/Building-MoonDeploy).
 
-## Running applications
+
+## Running an application
+
+
+
 
 * While consulting a web page in the browser, download a **.moondeploy** file and open it with MoonDeploy - for example, by double-clicking it
 
