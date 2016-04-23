@@ -4,7 +4,7 @@ Software deployment is a very general, platform-specific activity: from simple z
 
 Existing solutions such as [Java Web Start](http://www.oracle.com/technetwork/java/javase/javawebstart/index.html), [Getdown](https://github.com/threerings/getdown/) and [Zero Install](http://0install.net/) are brilliant ways of installing applications from the web browser (and not only) to the user's directory - each technology focusing on specific aspects.
 
-*MoonDeploy* is a lightweight, minimalist deployment tool automating downloads and updates of zip packages containing GUI application components; moreover, it provides a centralized, per-user directory called *App gallery*, where all the apps installed via MoonDeploy reside.
+*MoonDeploy* is a lightweight, minimalist deployment tool automating downloads and updates of zip packages containing application components; moreover, it provides a centralized, per-user directory called *App gallery*, where all the apps installed via MoonDeploy reside.
 
 As a paramount feature, it is designed to be absolutely *optional*:
 
