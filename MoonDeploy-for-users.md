@@ -39,7 +39,7 @@ Most often, you'll employ MoonDeploy by consulting a web page in the browser and
 
 To open an app descriptor:
 
-* If you installed MoonDeploy using the dedicated installers for *Windows* or *Linux*, just double-click the file
+* If you installed MoonDeploy using the dedicated installers for *Windows* or *Linux*, just double-click the descriptor file
 
 * More generally, especially if you feel comfortable with your system shell, you could run at the command line:
 
