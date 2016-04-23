@@ -11,9 +11,7 @@ MoonDeploy is a *simple* and *open source* tool, written in Go, that:
 
 * Automatically checks for updates and installs them
 
-* Is especially suitable for open source applications hosted on [GitHub](https://github.com/)
-
-There are already similar solutions (for example Java Web Start, Getdown or Zero Install), but MoonDeploy is designed to make both deployment and installation definitely minimalist and simple, as well as GitHub-aware.
+* Is especially suitable for *open source applications* hosted on [GitHub](https://github.com/)
 
 
 ## Requirements
