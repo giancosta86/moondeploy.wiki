@@ -43,7 +43,7 @@ As a paramount feature, it is designed to be absolutely *optional*:
 
 ### Satellite projects
 
-* [MoonDeploy-Gradle](https://github.com/giancosta86/MoonDeploy-Gradle): a Gradle plugin that makes even simpler the creation of application descriptors - in particular, you can inject Gradle variables into your descriptor
+* [MoonDeploy-Gradle](https://github.com/giancosta86/MoonDeploy-Gradle): a Gradle plugin to automate the creation of application descriptors - in particular, you can inject Gradle variables into a descriptor
 
 * [MoonDeploy-Ant](https://github.com/giancosta86/MoonDeploy-Ant): a set of Ant tasks mainly dedicated to developing a custom solution based on MoonDeploy and Ant (including Maven build processes)
 
@@ -67,10 +67,14 @@ For further information, please refer to the [GoDoc](https://godoc.org/github.co
 
 ## User experience
 
-The wiki includes a detailed [user guide](MoonDeploy-for-users) with screenshots. 
+The wiki includes a detailed [user guide](MoonDeploy-for-users) with screenshots.
+
+## Frequently-asked questions (FAQ)
+
+A [list of FAQs](FAQ) is available in the wiki.
 
 
-## First applications with MoonDeploy
+## First applications using MoonDeploy
 
 * [Chronos IDE](http://gianlucacosta.info/Chronos-IDE), the development environment for my very first programming language!  :ghost:  It's also the very first application using MoonDeploy.
 
