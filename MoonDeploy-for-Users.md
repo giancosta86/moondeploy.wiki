@@ -5,7 +5,7 @@
 
 MoonDeploy is a simple and open source tool, written in Go, that:
 
-* Starts any application having an associated **.moondeploy** descriptor
+* Starts any application having an associated **.moondeploy** file (called **app descriptor**)
 
 * Transparently and consistently organizes (by website) such applications in a centralized, per-user directory - called *app gallery*: by default, such directory is **USER_DIRECTORY/MoonDeploy/apps**
 
@@ -18,9 +18,7 @@ There are already similar solutions (for example Java Web Start, Getdown or Zero
 
 ## Requirements
 
-MoonDeploy requires a **64-bit** system. In particular, to correctly start applications from your web browser, it is recommended that you use the *64-bit version of your favorite browser*, which should be free to download from the browser's website.
-
-Actually, on Windows and Linux, MoonDeploy requires the *GTK runtime libraries* - but they are already provided by the Windows installer and are usually available on modern Linux distributions.
+MoonDeploy requires a **64-bit** system; actually, on Windows and Linux, MoonDeploy requires the *GTK runtime libraries* - but they are already provided by the Windows installer and are usually available on modern Linux distributions.
 
 
 ## Installation
@@ -37,13 +35,24 @@ If you are an experienced user, you might want to add the GTK+ user interface to
 
 ## Running an application
 
+Most often, you'll employ MoonDeploy by consulting a web page in the browser and downloading a **.moondeploy** file - it is called an *application descriptor*: MoonDeploy opens such files and automatically downloads the application for you.
 
 
 
-* While consulting a web page in the browser, download a **.moondeploy** file and open it with MoonDeploy - for example, by double-clicking it
 
 * By default, the app gallery, which contains all the installed apps, is **USER_DIRECTORY/MoonDeploy/apps**
 
 * Whenever an application is run, MoonDeploy stores a dedicated log within the logs directory. By default, it is **USER_DIRECTORY/MoonDeploy/logs**
 
 * To uninstall an application, just remove its directory from the app gallery using your file manager
+
+
+## Screenshots
+
+### Screenshots
+
+![First-run prompt](https://github.com/giancosta86/moondeploy/blob/master/screenshots/firstRun.png)
+
+![Downloading](https://github.com/giancosta86/moondeploy/blob/master/screenshots/downloading.png)
+
+![Desktop shortcut](https://github.com/giancosta86/moondeploy/blob/master/screenshots/desktopShortcut.png)
