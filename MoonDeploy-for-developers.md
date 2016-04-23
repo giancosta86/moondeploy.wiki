@@ -76,7 +76,7 @@ A [list of FAQs](FAQ) is available in the wiki.
 
 ## First applications using MoonDeploy
 
-* [Chronos IDE](http://gianlucacosta.info/Chronos-IDE), the development environment for my very first programming language!  :ghost:  It's also the very first application using MoonDeploy.
+* [Chronos IDE](http://gianlucacosta.info/Chronos-IDE), the visual development environment of a programming language dedicated to Discrete-Event simulation - created by MoonDeploy's author! :ghost:
 
 * [GraphsJ](http://gianlucacosta.info/GraphsJ), a didactic ScalaFX application and framework for running graph algorithms
 
