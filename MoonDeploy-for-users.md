@@ -78,6 +78,11 @@ Again, there are 2 simple ways:
 * When the *logs* directory has reached a threshold (30 logs), it will be automatically emptied.
 
 
+## Customizing MoonDeploy
+
+MoonDeploy has a few parameters that can be changed by the user: please, consult the [Settings](settings) page in the wiki.
+
+
 ## Screenshots
 
 ![First-run prompt](https://github.com/giancosta86/moondeploy/blob/master/screenshots/firstRun.png)
