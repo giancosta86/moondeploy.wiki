@@ -46,3 +46,12 @@ Existing solutions such as [Java Web Start](http://www.oracle.com/technetwork/ja
  ```
 
  then refer to the GoDoc page cited below.
+
+
+## First applications using MoonDeploy
+
+* [Chronos IDE](http://gianlucacosta.info/Chronos-IDE), the development environment for my very first programming language!  :ghost:  It's also the very first application using MoonDeploy.
+
+* [GraphsJ](http://gianlucacosta.info/GraphsJ), a didactic ScalaFX application and framework for running graph algorithms
+
+* [KnapScal](http://gianlucacosta.info/KnapScal), a ScalaFX didactic application for the Knapsack problem
