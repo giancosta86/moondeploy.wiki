@@ -37,6 +37,14 @@ If you are an experienced user, you might want to add the GTK+ user interface to
 
 Most often, you'll employ MoonDeploy by consulting a web page in the browser and downloading a **.moondeploy** file - it is called *application descriptor*: MoonDeploy can open such files and then automatically downloads the related applications for you.
 
+To open an app descriptor:
+
+* If you installed MoonDeploy using the dedicated installers for *Windows* or *Linux*, just double-click the file
+
+* More generally, especially if you feel comfortable with your system shell, you could run at the command line:
+
+  > MOONDEPLOY_DIRECTORY_ON_YOUR_SYSTEM/moondeploy DESCRIPTOR_FILE
+
 Once an application is installed, *on the first run*, by MoonDeploy, it is stored in a dedicated area called **app gallery** - one for each user in the system; its default path is **USER_DIRECTORY/MoonDeploy/apps**.
 
 Every application is installed, within the app gallery, in a directory depending on its website: for example, apps downloaded from **GitHub** will be installed under the **github.com** subdirectory of the app gallery.
