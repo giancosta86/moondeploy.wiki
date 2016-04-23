@@ -10,7 +10,7 @@ As a paramount feature, it is designed to be absolutely *optional*:
 
 * Users having MoonDeploy will quickly & easily install and run new applications - via web browser, IM messaging, e-mail and *any other medium enabling the transfer of a JSON descriptor*
 
-* Users not having MoonDeploy (yet! ^\_\_^!) will manually download the zip files for an application, as if MoonDeploy was never invented: there is *not* a dedicated binary package
+* Users not having MoonDeploy (yet! ^\_\_^!) will manually download the zip files for an application, as if MoonDeploy was never invented: there is *not* a dedicated binary package format.
 
 
 ### Principles
@@ -63,6 +63,11 @@ The Go library can be installed via the usual **go** tools:
  ```
 
 For further information, please refer to the [GoDoc](https://godoc.org/github.com/giancosta86/moondeploy) page.
+
+
+## User experience
+
+The wiki includes a detailed [user guide](MoonDeploy-for-users) with screenshots. 
 
 
 ## First applications with MoonDeploy
