@@ -16,7 +16,9 @@ MoonDeploy is a *simple* and *open source* tool, written in Go, that:
 
 ## Requirements
 
-MoonDeploy requires a **64-bit** system; actually, on Windows and Linux, MoonDeploy requires the *GTK runtime libraries* - but they are already provided by the Windows installer and are usually available on modern Linux distributions.
+MoonDeploy requires a **64-bit** system. 
+
+Actually, on Windows and Linux, MoonDeploy requires the *GTK runtime libraries* - but they are already provided by the Windows installer and are usually available on modern Linux distributions.
 
 
 ## Installation
