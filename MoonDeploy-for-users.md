@@ -35,30 +35,31 @@ If you are an experienced user, you might want to add the GTK+ user interface to
 
 ## Installing an application
 
-Most often, you'll employ MoonDeploy by consulting a web page in the browser and downloading a **.moondeploy** file - it is called *application descriptor*: MoonDeploy can open such files and then automatically downloads the related applications for you.
+Most often, you'll use MoonDeploy by consulting a web page in the browser and downloading a **.moondeploy** file - it is called *application descriptor*: MoonDeploy can open such files and will automatically download the related applications for you.
 
-To open an app descriptor:
+Installation occurs when you start an application *for the first time*; subsequent runs will employ the available downloaded files, even if MoonDeploy will usually try to look for an updated version of the application in question.
 
-* If you installed MoonDeploy using the dedicated installers for *Windows* or *Linux*, just double-click the descriptor file
-
-* More generally, especially if you feel comfortable with your system shell, you could run at the command line:
-
-  > MOONDEPLOY_DIRECTORY_ON_YOUR_SYSTEM/moondeploy DESCRIPTOR_FILE
-
-Once an application is installed, *on the first run*, by MoonDeploy, it is stored in a dedicated area called **app gallery** - one for each user in the system; its default path is **USER_DIRECTORY/MoonDeploy/apps**.
+Once an application is installed, it is stored in a dedicated area called **app gallery** - one for each user in the system; its default path is **USER_DIRECTORY/MoonDeploy/apps**.
 
 Every application is installed, within the app gallery, in a directory depending on its website: for example, apps downloaded from **GitHub** will be installed under the **github.com** subdirectory of the app gallery.
 
-
 ## Running an application
 
-There are 3 ways to run an application:
+
+There are 3 ways to run an app:
 
 * Double-click on its Desktop icon, provided you agreed to create it on first run
 
 * Install [MaanBloem](http://gianlucacosta.info/MaanBloem), a visual, user-friendly application to easily run and manage your MoonDeploy applications. Start it (usually, via the Desktop shortcut), then select the app you wish to start and press the **Run app** button
 
-* Find its **.moondeploy** descriptor in the dedicated directory of the app gallery, then open it with MoonDeploy - usually, by double-clicking on it, or by invoking **moondeploy DESCRIPTOR_FILE** on the command line.
+* Open its app descriptor - either the one you downloaded to start the installation process or the one in the app gallery - they are equivalent, as they refer to the very same app.
+
+  * If you installed MoonDeploy using the dedicated installers for *Windows* or *Linux*, just double-click the descriptor file
+ 
+  * More generally, especially if you feel comfortable with your system shell, you could run at the command line:
+
+    > MOONDEPLOY_DIRECTORY_ON_YOUR_SYSTEM/moondeploy DESCRIPTOR_FILE
+
 
 
 ## Uninstalling an application
@@ -72,7 +73,7 @@ Again, there are 2 simple ways:
 
 ## Logging
 
-* Whenever an application is run, MoonDeploy stores a dedicated log within the logs directory. By default, it is **USER_DIRECTORY/MoonDeploy/logs**
+* Whenever an application is run, MoonDeploy stores a dedicated log within the logs directory (by default, **USER_DIRECTORY/MoonDeploy/logs**)
 
 * When the *logs* directory has reached a threshold (30 logs), it will be automatically emptied.
 
