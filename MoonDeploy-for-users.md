@@ -58,7 +58,9 @@ There are 3 ways to run an app:
  
   * More generally, especially if you feel comfortable with your system shell, you could run at the command line:
 
-    > MOONDEPLOY_DIRECTORY_ON_YOUR_SYSTEM/moondeploy DESCRIPTOR_FILE
+    > moondeploy DESCRIPTOR_FILE
+
+    provided that MoonDeploy's directory is in your PATH.
 
 
 
