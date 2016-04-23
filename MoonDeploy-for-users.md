@@ -33,23 +33,43 @@ MoonDeploy can be easily installed:
 If you are an experienced user, you might want to add the GTK+ user interface to your Mac OS version, too: please, consult [the build wiki page](https://github.com/giancosta86/moondeploy/wiki/Building-MoonDeploy).
 
 
+## Installing an application
+
+Most often, you'll employ MoonDeploy by consulting a web page in the browser and downloading a **.moondeploy** file - it is called *application descriptor*: MoonDeploy can open such files and then automatically downloads the related applications for you.
+
+Once an application is installed, *on the first run*, by MoonDeploy, it is stored in a dedicated area called **app gallery** - one for each user in the system; its default path is **USER_DIRECTORY/MoonDeploy/apps**.
+
+Every application is installed, within the app gallery, in a directory depending on its website: for example, apps downloaded from **GitHub** will be installed under the **github.com** subdirectory of the app gallery.
+
+
 ## Running an application
 
-Most often, you'll employ MoonDeploy by consulting a web page in the browser and downloading a **.moondeploy** file - it is called an *application descriptor*: MoonDeploy opens such files and automatically downloads the application for you.
+There are 3 ways to run an application:
+
+* Double-click on its Desktop icon, provided you agreed to create it on first run
+
+* Install [MaanBloem](http://gianlucacosta.info/MaanBloem), a visual, user-friendly application to easily run and manage your MoonDeploy applications. Start it (usually, via the Desktop shortcut), then select the app you wish to start and press the **Run app** button
+
+* Find its **.moondeploy** descriptor in the dedicated directory of the app gallery, then open it with MoonDeploy - usually, by double-clicking on it, or by invoking **moondeploy DESCRIPTOR_FILE** on the command line.
 
 
+## Uninstalling an application
+
+Again, there are 2 simple ways:
+
+* Start [MaanBloem](http://gianlucacosta.info/MaanBloem), then select the app you wish to delete and press **Uninstall**
+
+* Alternatively, just delete its directory using its favorite file manager
 
 
-* By default, the app gallery, which contains all the installed apps, is **USER_DIRECTORY/MoonDeploy/apps**
+## Logging
 
 * Whenever an application is run, MoonDeploy stores a dedicated log within the logs directory. By default, it is **USER_DIRECTORY/MoonDeploy/logs**
 
-* To uninstall an application, just remove its directory from the app gallery using your file manager
+* When the *logs* directory has reached a threshold (30 logs), it will be automatically emptied.
 
 
 ## Screenshots
-
-### Screenshots
 
 ![First-run prompt](https://github.com/giancosta86/moondeploy/blob/master/screenshots/firstRun.png)
 
