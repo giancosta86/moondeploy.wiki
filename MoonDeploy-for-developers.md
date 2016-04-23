@@ -25,7 +25,7 @@ As a paramount feature, it is designed to be absolutely *optional*:
 
 * **GitHub-friendly**: [GitHub](https://github.com/) is a brilliant platform for software development; applications deployed on GitHub can be automatically updated to their latest versions just by following a very easy naming convention for the *BaseURL* in their [app descriptor](https://github.com/giancosta86/moondeploy/wiki/App-descriptor:-Version-3).
 
-* **Simplicity**: installed apps reside in the per-user *App gallery*, organized by *host* and *base URL path*. Running an application is as easy as making MoonDeploy open a *.moondeploy* file - which can be simplified by the file association tool provided by modern desktop environments. The user can see the files that compose an app by opening its directory in the app gallery. Likewise, uninstalling an app is achieved by deleting the related directory. [MaanBloom](http://gianlucacosta.info/MaanBloem/), a dedicated tool, simplifies these tasks even further.
+* **Simplicity**: installed apps reside in the per-user *App gallery*, organized by *host* and *base URL path*. Running an application is as easy as making MoonDeploy open a *.moondeploy* file - which can be simplified by the file association tool provided by modern desktop environments; likewise, uninstalling an app is achieved by deleting the related directory. [MaanBloom](http://gianlucacosta.info/MaanBloem/), a dedicated tool, simplifies these tasks even further.
 
 * **Extensibility**: MoonDeploy is also *a Go library* which you can use to create a custom installer - not necessarily tied to the default app gallery; for example, you might want to create a more intriguing, app-specific loader
 
