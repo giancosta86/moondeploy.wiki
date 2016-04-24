@@ -47,7 +47,7 @@ The structure is fairly simple - let's see and comment an example::
 
 The fields can be in any order (as the descriptor is a JSON file), and can be briefly described as follows:
 
-* **DescriptorVersion**: states how MoonDeploy should interpret the descriptor. For now, it should always be set to **3.0**. *Required*
+* **DescriptorVersion**: states how MoonDeploy should interpret the descriptor. For now, it should always be set to **"3.0"**. *Required*
 
 * **BaseURL**: the URL (*HTTP or HTTPS*) from which the packages will be downloaded. It generally refers to the URL where the descriptor itself will reside. Furthermore, it should be HTTPS, for enhanced security. *Required*
 
