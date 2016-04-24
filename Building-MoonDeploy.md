@@ -30,9 +30,9 @@ Considering the portable nature of the Go programming language, the required ste
 
 0. Assign such dir to the **GOPATH** environment variable
 
-0. Within **GOPATH**, create the **src/github.com/giancosta86/moondeploy** directory subtree
+0. Within **GOPATH**, create the **src/github.com/giancosta86** directory subtree
 
-0. Open a terminal within the **moondeploy** directory 
+0. Open a terminal within the **giancosta86** directory 
 
 0. Run: 
  ```bash
