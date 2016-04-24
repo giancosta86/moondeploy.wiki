@@ -7,7 +7,7 @@ The app descriptor must be a JSON file - preferably having **.moondeploy** exten
 
 ## Descriptor format
 
-The structure is fairly simple - let's see and comment an example where *all* the fields are employed:
+The structure is fairly simple - let's see and comment an example::
 
 ```json
 {
