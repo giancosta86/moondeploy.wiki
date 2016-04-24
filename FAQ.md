@@ -7,9 +7,9 @@
 
 It depends - the choice of the tools should be a consequence of your requirements: Java Web Start is based on the massive use of signing, which, in some cases, might be mandatory - for example, because of agreements.
 
-However, in several real-world contexts, such approach might be overwhelmingly bureaucratic and not affordable - in such cases, the extra layer of security provided by signing does *not* justify its overhead.
+However, in several real-world contexts, such approach might be overwhelmingly bureaucratic and not affordable - the extra layer of security provided by signing does *not* always justify its overhead.
 
-Therefore, an alternative solution could be just creating a zip file for the user to download - relying on other secure technologies - especially HTTPS. This is generally slightly less reliable than digital signatures, but fairly easier and cheaper to set up.
+Therefore, an alternative solution could be just creating a zip file for the user to download - relying on other secure technologies - especially HTTPS. This is generally less reliable than digital signatures, but far easier to setup and actually very frequent.
 
 MoonDeploy focuses on the fact that applications may be packaged as zip files, and provides both a centralised, well-organised *app gallery* and *auto-update features*; as for the security:
 
