@@ -51,7 +51,11 @@ The fields can be in any order (as the descriptor is a JSON file), and can be br
 
 * **BaseURL**: the URL (*HTTP or HTTPS*) from which the packages will be downloaded. It generally refers to the URL where the descriptor itself will reside. Furthermore, it should be HTTPS, for enhanced security. *Required*
 
-	**NOTE**: if BaseURL has the following format: **https://github.com/USER_NAME/REPO_NAME/releases/latest**, then MoonDeploy will automatically call [GitHub's API](https://developer.github.com/) to resolve the actual URL of the latest descriptor for the given repository.
+ **NOTE**: if BaseURL has the following format: 
+
+ > htt<span>ps://</span>github.com/USER_NAME/REPO_NAME/releases/latest
+
+ MoonDeploy will automatically call [GitHub's API](https://developer.github.com/) to resolve the actual URL of the latest descriptor for the given repository.
 
 * **DescriptorFileName**: the name of the descriptor file itself, as stored in the base URL. This means that the descriptor file **must** be named according to its *DescriptorFileName* field (for security reasons). *Optional*: if missing, *App.moondeploy* will be assumed.
 
@@ -92,7 +96,7 @@ The fields can be in any order (as the descriptor is a JSON file), and can be br
 
     0. For every package in the new descriptor:
 
-      > if its version is an empty string *or* if the old version is an empty string *or* if it was not present in the old descriptor *or* the package version in the new descriptor is newer than the package version in the old descriptor, then download it
+      > if its version is an empty string *or* if the old version is an empty string *or* if the package was not present in the old descriptor *or* the package version in the new descriptor is newer than the package version in the old descriptor, then download it
 
     0. If all the packages in the new descriptor are to be downloaded, the whole local directory containing the application files is deleted and created anew
 
@@ -125,4 +129,4 @@ which uniquely define an application and can never be changed after publishing t
 
 ## Migrating legacy descriptors
 
-Legacy descriptors can be easily ported to the new format - with a caveat: in the new version of the descriptor, **DescriptorFileName** must be left undeclared and the descriptor file must be named **App.moondeploy**, for security and compatibility reasons.
+Legacy descriptors can be easily ported to the new format - with a caveat: in the new version of the descriptor, **DescriptorFileName** must be left undeclared or set to "App.moondeploy", and the descriptor file must be named **App.moondeploy**, for security and compatibility reasons.
