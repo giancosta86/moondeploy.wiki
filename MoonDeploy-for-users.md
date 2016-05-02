@@ -29,8 +29,7 @@ MoonDeploy can be easily installed:
 
 * **Linux** - Download *MoonDeploy-linux.zip* from the [download area](https://github.com/giancosta86/moondeploy/releases/latest), extract it and run the *setup.sh* script: it will install MoonDeploy *for the current user*
 
-* **Mac OS X** - it is now supported, but the GUI is command-line only: you should download MoonDeploy's zip file from the [download area](https://github.com/giancosta86/moondeploy/releases/latest), extract it and manually associate MoonDeploy with *.moondeploy* files in your file manager.
-If you are an experienced user, you might want to add the GTK+ user interface to your Mac OS version, too: please, consult [the build wiki page](https://github.com/giancosta86/moondeploy/wiki/Building-MoonDeploy).
+* **Mac OS X** - unfortunately, it is not directly supported at the moment, but MoonDeploy can be built from sources! ^\_\_^ Just refer to [the build recipe wiki page](https://github.com/giancosta86/moondeploy/wiki/Building-MoonDeploy).
 
 
 ## Installing an application
@@ -61,7 +60,6 @@ There are 3 ways to run an app:
     > moondeploy DESCRIPTOR_FILE
 
     provided that MoonDeploy's directory is in your PATH.
-
 
 
 ## Uninstalling an application
