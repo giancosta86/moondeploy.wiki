@@ -92,8 +92,9 @@ On Mac OS, you can replace the Bash user interface with the GTK+ user interface:
 
 0. Be sure to add the resource files (in particular, **.png** images) from the **PROJECT_DIR/moonclient/resources/** directory
 
-
 Now, to run an application packaged with MoonDeploy you should just run:
  ```bash
  moondeploy "any .moondeploy descriptor"
  ```
+
+Finally, do not forget that you might want to associate MoonDeploy with .moondeploy files, to run them - for example - when you download them from the web.
