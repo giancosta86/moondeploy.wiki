@@ -19,12 +19,12 @@ Considering the portable nature of the Go programming language, the required ste
  
   * add its **bin** subdirectory to the **PATH** environment variable
 
+0. Install a suitable C compiler
+
 
 If you also wish the GUI interface (the default for Windows and Linux, but not Mac):
 
-0. Install a suitable C compiler
-
-0. install library support for GTK 3
+* install library support for GTK 3
 
 The last points above are definitely an OS-dependent process, which might require you to consult the documentation of your operating system, compiler and libraries
 
