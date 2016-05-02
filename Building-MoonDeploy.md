@@ -97,4 +97,4 @@ Now, to run an application packaged with MoonDeploy you should just run:
  moondeploy "any .moondeploy descriptor"
  ```
 
-Finally, do not forget that you might want to associate MoonDeploy with .moondeploy files, to run them - for example - when you download them from the web.
+Finally, please note that you might want to associate MoonDeploy with .moondeploy files, to run them - for example - when you download them from the web.
