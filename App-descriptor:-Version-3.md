@@ -2,7 +2,7 @@
 
 An app descriptor declares that a version of the application is available at a given *base URL*, from which its *packages* (that is, one or more *zip archives* containing the application files) will be downloaded.
 
-The app descriptor must be a JSON file - preferably having **.moondeploy** extension, whereas its companion zip archives can be created as you wish - for example, by Gradle's *application* plugin.
+The app descriptor must be a JSON file - having **.moondeploy** extension, whereas its companion zip archives can be created as you wish - for example, by Gradle's *application* plugin.
 
 
 ## Descriptor format
