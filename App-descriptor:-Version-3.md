@@ -2,7 +2,7 @@
 
 An app descriptor declares that a version of the application is available at a given *base URL*, from which its *packages* (that is, one or more *zip archives* containing the application files) will be downloaded.
 
-The app descriptor must be a JSON file - having **.moondeploy** extension, whereas its companion zip archives can be created as you wish - for example, by Gradle's *application* plugin.
+The app descriptor must be a JSON file having **.moondeploy** extension, whereas its companion zip archives can be created as you wish - for example, by Gradle's *application* plugin.
 
 
 ## Descriptor format
@@ -57,7 +57,7 @@ The fields can be in any order (as the descriptor is a JSON file), and can be br
 
  MoonDeploy will automatically call [GitHub's API](https://developer.github.com/) to resolve the actual URL of the latest descriptor for the given repository.
 
-* **DescriptorFileName**: the name of the descriptor file itself, as stored in the base URL. This means that the descriptor file **must** be named according to its *DescriptorFileName* field (for security reasons). *Optional*: if missing, *App.moondeploy* will be assumed.
+* **DescriptorFileName**: the name of the descriptor file itself, as stored in the base URL. This means that the descriptor file **must** be named according to its *DescriptorFileName* field (for security reasons). The descriptor file name **must** end with **.moondeploy** extension. *Optional*: if missing, *App.moondeploy* will be assumed.
 
 
 * **Name**: application name. Used when resolving the application's directory and shown in desktop shortcuts as well. *Required*
