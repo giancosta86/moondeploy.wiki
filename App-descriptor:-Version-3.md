@@ -59,6 +59,8 @@ The fields can be in any order (as the descriptor is a JSON file), and can be br
 
 * **DescriptorFileName**: the name of the descriptor file itself, as stored in the base URL. This means that the descriptor file **must** be named according to its *DescriptorFileName* field (for security reasons). The descriptor file name **must** end with **.moondeploy** extension. *Optional*: if missing, *App.moondeploy* will be assumed.
 
+  **PLEASE, NOTE:** even if you change descriptor file names with **DescriptorFileName**, you can only have at most **one** app descriptor having a given **Base URL**. More precisely, when running an application having the very same base url of an application already installed, MoonDeploy will stop running the newer application, showing an error. In practice, you just need to deploy app descriptors to different directories of your website - and the problem should never arise if you host your projects on GitHub! ^\_\_^
+
 
 * **Name**: application name. Used when resolving the application's directory and shown in desktop shortcuts as well. *Required*
 
