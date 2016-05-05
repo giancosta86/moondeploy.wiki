@@ -2,7 +2,7 @@ Unfortunately, Mac OS is not directly supported at the moment, but MoonDeploy ca
 
 This short tutorial is mainly dedicated to Mac OS users - especially if they wish to customize MoonDeploy making it employ the GTK+ user interface (available out-of-the-box for Windows and Linux) in lieu of the terminal interface.
 
-Considering the portable nature of the Go programming language, the required steps are the same for every OS.
+Considering the portable nature of the Go programming language, *the required steps are the same for every OS*.
 
 
 ## Requirements
